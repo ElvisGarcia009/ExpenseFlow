@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/ExpenseFlow.Api/">
+    <Project Path="ExpenseFlow.Api/ExpenseFlow.Api/ExpenseFlow.Api.csproj" />
+  </Folder>
+  <Folder Name="/ExpenseFlow.Core/">
+    <Project Path="ExpenseFlow.Core/ExpenseFlow.Core/ExpenseFlow.Core.csproj" />
+  </Folder>
+  <Folder Name="/ExpenseFlow.Playground/">
+    <Project Path="ExpenseFlow.Playground/ExpenseFlow.Playground/ExpenseFlow.Playground.csproj" />
+  </Folder>
+</Solution>
