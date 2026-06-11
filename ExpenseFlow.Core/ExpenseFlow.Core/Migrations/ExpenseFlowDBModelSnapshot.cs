@@ -22,6 +22,23 @@ namespace ExpenseFlow.Core.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("ExpenseFlow.Core.Models.Categoria", b =>
+                {
+                    b.Property<int>("Codigo")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Codigo"));
+
+                    b.Property<string>("Descrip")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Codigo");
+
+                    b.ToTable("Categorias");
+                });
+
             modelBuilder.Entity("ExpenseFlow.Core.Models.Transaccion", b =>
                 {
                     b.Property<int>("Id")

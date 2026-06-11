@@ -1,5 +1,4 @@
-﻿using ExpenseFlow.Core.Categorization;
-using ExpenseFlow.Core.Extraction;
+﻿using ExpenseFlow.Core.Extraction;
 using ExpenseFlow.Core.Models;
 
 
@@ -8,11 +7,10 @@ Stream documento = File.OpenRead(@"C:\Users\Elvis\csharp\PdfSpike\pdfSpike\examp
 string password = "";
 
 List<Transaccion> transacciones = new ExtractorBancoPopular().Extraer(documento, password);
-Categorizador categorizador = new();
 
 foreach (Transaccion transaccion in transacciones)
 {
-    transaccion.Categoria = categorizador.CategorizarTransaccion(transaccion.Entidad);
+   // transaccion.Categoria = categorizador.CategorizarTransaccion(transaccion.Entidad);
     transaccion.GetInfo();
 }
 
